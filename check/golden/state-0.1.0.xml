@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Parameters zoom="3" preset="6" pluginVersion="0.1.0">
+  <PARAM id="clicks" value="0.1343917697668076"/>
+  <PARAM id="copyPlays" value="0.0"/>
+  <PARAM id="filter1" value="-0.8222019672393799"/>
+  <PARAM id="filter2" value="-0.4192407727241516"/>
+  <PARAM id="filter3" value="-0.4080653786659241"/>
+  <PARAM id="filter4" value="-0.6283388137817383"/>
+  <PARAM id="goRound" value="0.0"/>
+  <PARAM id="hold1" value="0.0"/>
+  <PARAM id="hold2" value="0.0"/>
+  <PARAM id="hold3" value="0.0"/>
+  <PARAM id="hold4" value="0.0"/>
+  <PARAM id="in1" value="2.0"/>
+  <PARAM id="in2" value="2.0"/>
+  <PARAM id="in3" value="1.0"/>
+  <PARAM id="in4" value="2.0"/>
+  <PARAM id="input" value="0.07482431828975677"/>
+  <PARAM id="key" value="3.0"/>
+  <PARAM id="keysMode" value="0.0"/>
+  <PARAM id="keysPlay" value="5.0"/>
+  <PARAM id="length" value="5.0"/>
+  <PARAM id="level1" value="0.4792898595333099"/>
+  <PARAM id="level2" value="0.07303453236818314"/>
+  <PARAM id="level3" value="0.8940884470939636"/>
+  <PARAM id="level4" value="0.3146172165870667"/>
+  <PARAM id="loop1" value="1.0"/>
+  <PARAM id="loop2" value="0.0"/>
+  <PARAM id="loop3" value="1.0"/>
+  <PARAM id="loop4" value="0.0"/>
+  <PARAM id="mix" value="0.7091989517211914"/>
+  <PARAM id="mod1" value="0.707034707069397"/>
+  <PARAM id="mod2" value="0.5582501292228699"/>
+  <PARAM id="mod3" value="0.540009617805481"/>
+  <PARAM id="mod4" value="0.3637146353721619"/>
+  <PARAM id="output" value="0.9668657779693604"/>
+  <PARAM id="pitch1" value="11.10886192321777"/>
+  <PARAM id="pitch2" value="9.88116455078125"/>
+  <PARAM id="pitch3" value="4.268764495849609"/>
+  <PARAM id="pitch4" value="1.485452651977539"/>
+  <PARAM id="play1" value="0.0"/>
+  <PARAM id="play2" value="0.0"/>
+  <PARAM id="play3" value="0.0"/>
+  <PARAM id="play4" value="0.0"/>
+  <PARAM id="rec1" value="0.0"/>
+  <PARAM id="rec2" value="0.0"/>
+  <PARAM id="rec3" value="0.0"/>
+  <PARAM id="rec4" value="0.0"/>
+  <PARAM id="recStart" value="0.0"/>
+  <PARAM id="root" value="74.0"/>
+  <PARAM id="scale" value="26.0"/>
+  <PARAM id="snap" value="1.0"/>
+  <PARAM id="spread" value="0.2319063693284988"/>
+  <PARAM id="trackMode" value="0.0"/>
+  <PARAM id="undo" value="0.0"/>
+  <PARAM id="wear" value="0.6944930553436279"/>
+  <RECORDING sampler="1" length="426.66666666668021435" pitch="0.000000000"
+             copy="0" round="0" goes="1" cells="AAATAAwA9v8YANT/4P+6//L/5//D//j/y/8CAAMA5f8QAOP/IgAUACgACgDS/+//4v8lAG4AfwCQADsA8P+M/6D/d/+i/+P/sP/g/wgALQBgAEsAVAAlAEYA/v+s/5z/WP+i/wwANgA3AOr/uv+9/+H/0f8CACYAOABtAF4AawAyACsASgBTAGcA1v+V/3X/bP/K/y4ArAC1AKQAXQAjAPn/yP/n/wQA8//T/73/2//X/wYA//8/AHEAOwBTAAoAzv/q/wAAkABnACwA1f+v/6z/dv+N/5r/xP/y//X/NwD+//n/+/9JADUAz/+m/1X/XP93/5P/BADk////x//K/8D/d//B/+P/DQAlAAEALwAPAA4ADQA3AC8ACAD8/7L/nP+Z/8L/eQCvALMAawBUABoA2v8HAN7/EQAkABYASgANAAwAEABjAJUAbQBcAB4AFwAZADkAdACJAI4AcwB1AAwAsv+b/4f/3P/x/+//FwAZACwANQBvAFsAMAAoAML/mf9i/1z/pf/1/wwA+v/t/7n/wP/O/9H////4/xwAEgD+/+3/0v8UAAsAFADy/5H/gf9d/4j/uf8TAEMAWwBsAB0A5v+v/6j/4f/7/wIAxf+8/63/2P8WAAYAPQAxACYALQDw/wAA//87AHIAawBMAOv/zv+s/5r/p/+t//b///8sACkAMQA4AC8AXgAlAPv/u/+C/5H/gf++/+v/IgAuAOn/6f+x/6j/3f8FADQACwD6//L/IAAiABkAJQAEAAMA3v+7/73/sP/9/20AygC8AHsAWAAIAAYABAACAC8AHwAsACgAOAAsADQAeQCLAHYAPQASAAMA+/8jAE4AnACBAGMAPQDq/8z/pv+//+z/5f/c//j/OgA7AEIAUAA1ADEAEQDZ/6f/av9q/7L/GwAWAAIA3f/D/9L/1f8BAAwACAAFAAIAGADk/9X/7f/s//T/tv+L/3H/b/+Q/9f/OwA/AEUAJQDr/7n/hv+Q/6T/v/+u/7H/xP+r/83/2P/p/xEAAAALAN3/sf+o/+b/TABkAFAAFADV/7v/oP+r/6b/vP/Z/w4AQgAxADUAJwBAAFEAIwADALH/mv+O/8P/AAAWAD8AKwAJAPH/wv/S/+j/FAAlADQAJwA="/>
+  <RECORDING sampler="3" length="466.41721166075302563" pitch="-3.000000000"
+             copy="0" round="0" goes="1" cells="AAD9//P/4//N/8T/vv++/7X/tP/K/+3/IABvAJsAkABgADEADgAHAB8AMgA0ADkAMQAvADYATQBBAB0ACwARACIAQABOAEsALgD8/73/pv/X/yAAPgBFAEEAQgA+ADUAEQDl/8j/tv+v/9v/GwBFADcAGQD7/+v/9v/9//f/8f/h/8r/sP+u/7T/tf+1/7n/zP/+/zIAUwBPAC0A7P+0/67/0f/v//D/2f/O/8//0//J/7r/t/+1/6b/rf/K/wMAFgD3/7z/l/+c/7b/0v/8/xMAEgDz/9r/1v/g/+P/yP+m/63/z//+/xEABgDZ/6//pP+//+n/FgAbABAAAgDz/9X/vf++/8n/z//x/yQAdwDFAOAAuQB3AE4AQwA3AD0AQgBJAEUAPQA3AEsAbABlADYAHAAiAD8AUgBMACkAAADm/9v/4P8UAEcAXQBcAFIANgAXAAwACQDs/87/vf/Q/wgARQBPACkADQAFAPz////+//v/6//T/6r/k/+n/8f/wP+5/8b/7f8cAEEAQAAlAAkA6v/C/8D/5P8FAP7/4f/C/7T/v//T/8v/v/+u/6//yP/4/xAA8//H/6z/nv+s/8b/6/8KABsACgDj/9b/6f/n/8z/r/+t/8P/6v8CAAUA+//p/8T/sv/F//L/DgAJAPH/3f/h/+3/4f/Y/9n/7P8TAEsAhgCqALEAowB+AF8ASQBCAEQARwA9ACMAFgAqAEkAXABJACsAIAArADcANgAuACEA/P/e/93/BAA9AF4AWQBDADkANwAiAAkA8v/f/9D/zf/h/wsAOABJAC8AEQD+//z/AQADAOz/w/+k/5z/ov+8/87/zP/P/+3/EwAtADcAMwATAOz/zf/C/9f/+f8CAO//4P/g/9X/zP/C/7v/tv+z/7X/yv/7/x0AAwDR/7D/qv+5/9P/6P/w//b//P/y/+//8f/m/8v/uv+6/8X/3////wkAAQDs/9T/zv/m/wIAAQDz/+3/3//Y/93/5P/p//H/AgAZAFIAlgCyAJ0AewBfAFIASgA/ADIALwA0ACoAIQAsAEMARwA0ABwADAAYADIANwAoABIA9P/o//n/JQBHAE4ASwA9AC8AIwAWAAQA7//c/8//3P8IACwANgAlAA4AAgD6//P/6f/m/+b/0/+x/6D/qP/B/9D/0//Y//f/LABMAEoAMQAKAOX/yv/C/9H/5//3//X/7//r/+D/1f/H/7j/pv+i/7j/2//+/wsA+P/a/w=="/>
+</Parameters>

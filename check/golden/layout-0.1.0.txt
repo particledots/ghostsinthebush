@@ -1,0 +1,54 @@
+0 rec1 v1 | 1 Record | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+1 play1 v1 | 1 Play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+2 hold1 v1 | 1 Hold play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+3 loop1 v1 | 1 Loop | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+4 in1 v1 | 1 Input from | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Track;Circle;Both
+5 pitch1 v1 | 1 Pitch | range -12.0000..12.0000 step 0.0000 skew 1.0000 | default 0.0000
+6 filter1 v1 | 1 Filter | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+7 mod1 v1 | 1 Mod | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+8 level1 v1 | 1 Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+9 rec2 v1 | 2 Record | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+10 play2 v1 | 2 Play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+11 hold2 v1 | 2 Hold play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+12 loop2 v1 | 2 Loop | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+13 in2 v1 | 2 Input from | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices Track;Circle;Both
+14 pitch2 v1 | 2 Pitch | range -12.0000..12.0000 step 0.0000 skew 1.0000 | default 0.0000
+15 filter2 v1 | 2 Filter | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+16 mod2 v1 | 2 Mod | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+17 level2 v1 | 2 Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+18 rec3 v1 | 3 Record | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+19 play3 v1 | 3 Play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+20 hold3 v1 | 3 Hold play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+21 loop3 v1 | 3 Loop | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+22 in3 v1 | 3 Input from | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices Track;Circle;Both
+23 pitch3 v1 | 3 Pitch | range -12.0000..12.0000 step 0.0000 skew 1.0000 | default 0.0000
+24 filter3 v1 | 3 Filter | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+25 mod3 v1 | 3 Mod | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+26 level3 v1 | 3 Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+27 rec4 v1 | 4 Record | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+28 play4 v1 | 4 Play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+29 hold4 v1 | 4 Hold play | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+30 loop4 v1 | 4 Loop | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 1.0000 | switch
+31 in4 v1 | 4 Input from | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 1.0000 | choices Track;Circle;Both
+32 pitch4 v1 | 4 Pitch | range -12.0000..12.0000 step 0.0000 skew 1.0000 | default 0.0000
+33 filter4 v1 | 4 Filter | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+34 mod4 v1 | 4 Mod | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+35 level4 v1 | 4 Level | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+36 wear v1 | Wear | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5000
+37 goRound v1 | Go round | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+38 length v1 | Length | range 0.0000..5.0000 step 1.0000 skew 1.0000 | default 4.0000 | choices Until full;1 beat;2 beats;1 bar;2 bars;4 bars
+39 recStart v1 | Recording starts | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 2.0000 | choices At once;Next beat;Next bar
+40 copyPlays v1 | Each copy plays | range 0.0000..3.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Once;2 times;4 times;8 times
+41 trackMode v1 | Track meanwhile | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Steps aside;Keeps playing
+42 undo v1 | Undo | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | switch
+43 clicks v1 | Clicks | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.4000
+44 spread v1 | Spread | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+45 input v1 | Input | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.5000
+46 snap v1 | Pitch snap | range 0.0000..2.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Semitones;Steps
+47 scale v1 | Scale | range 0.0000..28.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;Major (Ionian);Dorian;Phrygian;Lydian;Mixolydian;Aeolian (Natural Minor);Locrian;Harmonic Minor;Melodic Minor;Harmonic Major;Hungarian Minor;Phrygian Dominant;Double Harmonic (Byzantine);Neapolitan Minor;Neapolitan Major;Enigmatic;Major Pentatonic;Minor Pentatonic;Blues;Hirajoshi;In Sen;Kumoi;Iwato;Whole Tone;Octatonic (Whole-Half);Octatonic (Half-Whole);Prometheus;Chromatic
+48 key v1 | Key | range 0.0000..11.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices C;C#;D;D#;E;F;F#;G;G#;A;A#;B
+49 mix v1 | Mix | range -1.0000..1.0000 step 0.0000 skew 1.0000 | default 0.0000
+50 output v1 | Output | range 0.0000..1.0000 step 0.0000 skew 1.0000 | default 0.8000
+51 keysPlay v1 | Keys play | range 0.0000..6.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Off;1;2;3;4;All;In turn
+52 keysMode v1 | Keys mode | range 0.0000..1.0000 step 1.0000 skew 1.0000 | default 0.0000 | choices Held;Full
+53 root v1 | Root note | range 24.0000..96.0000 step 1.0000 skew 1.0000 | default 60.0000
