@@ -9,7 +9,7 @@ were used only to understand how the module behaves.
 In Logic: **Audio FX > Audio Units > particledots > Ghost Bush** (mono, stereo or mono-to-stereo). To play it from notes: a
 Software Instrument track, instrument slot, **AU MIDI-controlled Effects > particledots > Ghost Bush** (see Notes).
 
-Status: **0.1.0, the whole plugin, one milestone. Not yet tested in Logic.**
+Status: **0.1.0, finished. Tested in Logic on both Macs on 25 December 2026: works.**
 
 ## First sound
 
@@ -157,7 +157,7 @@ build red, and then there is no package.
    192 kHz; all 28 scales in 12 keys against a separate search; buttons, notes, UNDO, saving; random use of everything; memory
    and thread checkers.
 2. **CPU**: the build fails above 6% of one core with all four samplers recording or playing, filtering and bending, every knob
-   moving. Measured: about 1.5% (Linux).
+   moving. Measured: 1.8% (GitHub's Linux).
 3. **Plugin-layer check** (`GhostBushCheck`): the control list against `check/golden/layout-0.1.0.txt`, saved projects with
    their recordings, presets and their levels, the first-load run, notes, side chain, mono / mono to stereo / stereo, bounces,
    the panel (every text fits at every zoom, every control works, drawing cost, and the picture beside the approved one in
@@ -202,4 +202,11 @@ build red, and then there is no package.
 
 ## Test results
 
-None yet.
+### 0.1.0 (the whole plugin, the only milestone), 25 December 2026: works
+
+Tested by Bryn in Logic on both Macs: "on both macs. everything works". The build tested is Actions run 51800440520 (commit
+8d47272), built on one of GitHub's Apple Silicon Macs; the automatic tests on macOS covered both halves.
+
+The test, the same on both Macs: GO ROUND on a loop for about a minute; WEAR, FILTER and SPREAD turned while it runs; GO ROUND
+off, UNDO and UNDO again; PITCH and MOD on the sampler that plays; the project saved, closed and opened again; the same 8 bars
+bounced offline twice; in the instrument slot with a side chain, a chord held with the preset Haunted Keys.

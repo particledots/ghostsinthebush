@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 — the whole plugin (not yet tested in Logic)
+## 0.1.0 — the whole plugin
+
+Tested in Logic on both Macs, 25 December 2026: works (Actions run 51800440520, commit 8d47272).
 
 - Four samplers of 64,000 cells each: REC, PLAY, HOLD, LOOP, IN (track, circle, both), PITCH, FILTER, MOD, LEVEL.
 - The circle with WEAR, and GO ROUND, which keeps re-recording by itself. LENGTH, REC STARTS, EACH COPY PLAYS, TRACK MEANWHILE,
